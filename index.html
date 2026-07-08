@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SJ Painters | Concierge Painting in San Jose &amp; the Bay Area</title>
+<meta name="description" content="SJ Painters offers concierge-style interior, exterior, remodeling &amp; repair painting in San Jose and the Bay Area. We move furniture, protect floors, and clean up — you just relax. Call (408) 770-7109.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2B6B4E">
+<meta name="author" content="SJ Painters">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SJ Painters">
+<meta property="og:title" content="SJ Painters | Concierge Painting in San Jose &amp; the Bay Area">
+<meta property="og:description" content="Interior, exterior, remodeling &amp; repair painting. We move the furniture, protect your floors, and clean up after ourselves. You just relax.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1637177938129-0bc6a663a315?fm=jpg&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SJ Painters | Concierge Painting in San Jose &amp; the Bay Area">
+<meta name="twitter:description" content="We move the furniture, protect your floors, and clean up after ourselves. You just relax. Call (408) 770-7109.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1637177938129-0bc6a663a315?fm=jpg&amp;q=80&amp;w=1600&amp;auto=format&amp;fit=crop">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232B6B4E'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' fill='%23D4A853' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Housein Painter",
+  "name": "SJ Painters",
+  "description": "Concierge-style interior, exterior, remodeling and repair painting serving San Jose and the greater Bay Area.",
+  "telephone": "+1-408-770-7109",
+  "email": "jorgelopez0701@hotmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "San Jose",
+    "addressRegion": "CA",
+    "addressCountry": "US"
+  },
+  "areaServed": "San Francisco Bay Area",
+  "founder": {
+    "@type": "Person",
+    "name": "Jorge"
+  },
+  "image": "https://images.unsplash.com/photo-1637177938129-0bc6a663a315?fm=jpg&q=80&w=1600&auto=format&fit=crop",
+  "availableLanguage": ["English", "Spanish"]
+}
+</script>
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+Pro:wght@400;600&family=DM+Mono:wght@400;500&display=swap');
+
+  :root{
+    --canvas:#FAF8F5;
+    --trim:#F0EDE8;
+    --roller:#2B6B4E;
+    --roller-dark:#1e4f39;
+    --accent:#D4A853;
+    --ink:#1A1A1A;
+    --stone:#6B6B6B;
+    --font-display:'Playfair Display', Georgia, serif;
+    --font-body:'Source Sans Pro', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono:'DM Mono', 'Courier New', monospace;
+    --radius:16px;
+    --shadow:0 12px 32px rgba(26,26,26,.10);
+    --bar-height:68px;
+    --container:1120px;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body{
+    margin:0;
+    background:var(--canvas);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.6;
+    padding-bottom:var(--bar-height);
+  }
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; }
+  h1,h2,h3{ font-family:var(--font-display); font-weight:700; line-height:1.15; margin:0 0 .5em; }
+  p{ margin:0 0 1em; }
+  ul{ margin:0; padding:0; list-style:none; }
+  button{ font-family:inherit; cursor:pointer; }
+  .container{ width:100%; max-width:var(--container); margin:0 auto; padding:0 20px; }
+
+  /* Language toggle visibility */
+  [data-es]{ display:none; }
+  body[data-lang="es"] [data-en]{ display:none; }
+  body[data-lang="es"] [data-es]{ display:inline; }
+  body[data-lang="es"] span[data-es],
+  body[data-lang="es"] div[data-es],
+  body[data-lang="es"] p[data-es],
+  body[data-lang="es"] li[data-es]{ display:block; }
+  span[data-en],span[data-es]{ display:inline; }
+  body[data-lang="es"] span[data-en]{ display:none; }
+
+  /* Skip link */
+  .skip-link{
+    position:absolute; left:-999px; top:auto;
+    background:var(--ink); color:#fff; padding:12px 20px;
+    z-index:200; border-radius:0 0 8px 0;
+  }
+  .skip-link:focus{ left:0; top:0; }
+
+  .visually-hidden{
+    position:absolute !important; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+  }
+
+  /* Header */
+  header.site-header{
+    background:var(--canvas);
+    border-bottom:1px solid var(--trim);
+    padding:14px 0;
+  }
+  .header-row{ display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .wordmark{
+    font-family:var(--font-display); font-weight:700;
+    font-size:1.3rem; letter-spacing:.02em; color:var(--ink);
+    text-decoration:none; white-space:nowrap;
+  }
+  .wordmark span{ color:var(--roller); }
+  .header-actions{ display:flex; align-items:center; gap:10px; }
+  .lang-toggle{
+    background:none; border:1px solid var(--stone); color:var(--ink);
+    border-radius:999px; padding:6px 14px; font-family:var(--font-mono);
+    font-size:.8rem; letter-spacing:.02em;
+  }
+  .lang-toggle:hover{ border-color:var(--roller); color:var(--roller); }
+  .header-call{
+    display:none; align-items:center; gap:6px; text-decoration:none;
+    font-family:var(--font-mono); font-size:.9rem; color:var(--roller); font-weight:500;
+  }
+  @media(min-width:640px){ .header-call{ display:inline-flex; } }
+
+  /* Hero */
+  .hero{
+    position:relative;
+    min-height:78vh;
+    display:flex;
+    align-items:flex-end;
+    color:#fff;
+    background:linear-gradient(180deg, rgba(26,26,26,.15) 0%, rgba(26,26,26,.55) 65%, rgba(26,26,26,.78) 100%), var(--ink);
+    background-size:cover;
+    overflow:hidden;
+  }
+  .hero picture, .hero img.hero-bg{
+    position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;
+  }
+  .hero-overlay{
+    position:absolute; inset:0; z-index:1;
+    background:linear-gradient(180deg, rgba(26,26,26,.10) 0%, rgba(26,26,26,.45) 55%, rgba(26,26,26,.82) 100%);
+  }
+  .hero-content{ position:relative; z-index:2; padding:64px 0 48px; width:100%; }
+  .eyebrow{
+    font-family:var(--font-mono); text-transform:uppercase; letter-spacing:.14em;
+    font-size:.72rem; color:var(--accent); margin-bottom:14px; display:block;
+  }
+  .hero h1{ font-size:clamp(2.2rem,7vw,3.6rem); color:#fff; margin-bottom:.15em; }
+  .hero .lede{ font-family:var(--font-display); font-weight:600; font-size:clamp(1.3rem,4vw,1.9rem); color:var(--accent); margin-bottom:.6em; }
+  .hero p.desc{ max-width:46ch; color:#f2f0ec; font-size:1.05rem; }
+  .hero-ctas{ display:flex; flex-wrap:wrap; gap:14px; margin-top:24px; }
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    padding:14px 26px; border-radius:999px; font-weight:600; text-decoration:none;
+    font-size:1rem; border:2px solid transparent; transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
+    line-height:1;
+  }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn-primary{ background:var(--accent); color:var(--ink); }
+  .btn-primary:hover{ box-shadow:0 8px 20px rgba(212,168,83,.4); }
+  .btn-outline{ border-color:#fff; color:#fff; background:transparent; }
+  .btn-outline:hover{ background:rgba(255,255,255,.12); }
+  .btn-solid-green{ background:var(--roller); color:#fff; }
+  .btn-solid-green:hover{ box-shadow:0 8px 20px rgba(43,107,78,.4); }
+
+  /* Sections */
+  section{ padding:72px 0; }
+  .section-trim{ background:var(--trim); }
+  .section-head{ max-width:640px; margin:0 auto 44px; text-align:center; }
+  .section-head .eyebrow{ color:var(--roller); text-align:center; }
+  .section-head h2{ font-size:clamp(1.8rem,4.5vw,2.6rem); color:var(--ink); }
+  .section-head p{ color:var(--stone); font-size:1.05rem; }
+
+  /* Services grid */
+  .services-grid{
+    display:grid; grid-template-columns:1fr; gap:24px;
+  }
+  @media(min-width:640px){ .services-grid{ grid-template-columns:1fr 1fr; } }
+  @media(min-width:960px){ .services-grid{ grid-template-columns:repeat(4,1fr); } }
+  .service-card{
+    background:#fff; border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow);
+    display:flex; flex-direction:column;
+  }
+  .service-card .thumb{ aspect-ratio:4/3; overflow:hidden; }
+  .service-card .thumb img{ width:100%; height:100%; object-fit:cover; }
+  .service-card .body{ padding:20px 20px 24px; flex:1; display:flex; flex-direction:column; }
+  .service-icon{
+    width:40px; height:40px; border-radius:10px; background:var(--trim);
+    display:flex; align-items:center; justify-content:center; margin-bottom:12px;
+    color:var(--roller);
+  }
+  .service-card h3{ font-size:1.15rem; margin-bottom:.4em; }
+  .service-card p{ color:var(--stone); font-size:.95rem; flex:1; }
+
+  /* Concierge */
+  .concierge{ display:grid; grid-template-columns:1fr; gap:36px; align-items:center; }
+  @media(min-width:860px){ .concierge{ grid-template-columns:1fr 1fr; } }
+  .concierge-media{ border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); aspect-ratio:4/3; }
+  .concierge-media img{ width:100%; height:100%; object-fit:cover; }
+  .concierge-list{ display:flex; flex-direction:column; gap:18px; margin-top:24px; }
+  .concierge-list li{ display:flex; gap:14px; align-items:flex-start; font-size:1.05rem; }
+  .check{
+    flex-shrink:0; width:28px; height:28px; border-radius:50%; background:var(--roller);
+    color:#fff; display:flex; align-items:center; justify-content:center; margin-top:2px;
+  }
+  .concierge-list strong{ display:block; }
+  .concierge-punch{
+    font-family:var(--font-display); font-weight:700; font-size:1.5rem; color:var(--roller); margin-top:22px;
+  }
+
+  /* How it works */
+  .steps{ display:grid; grid-template-columns:1fr; gap:28px; counter-reset:step; }
+  @media(min-width:760px){ .steps{ grid-template-columns:repeat(3,1fr); } }
+  .step{ position:relative; padding:32px 24px 24px; background:#fff; border-radius:var(--radius); box-shadow:var(--shadow); }
+  .step-num{
+    font-family:var(--font-mono); font-size:.85rem; color:var(--accent); font-weight:500;
+    display:block; margin-bottom:10px; letter-spacing:.05em;
+  }
+  .step h3{ font-size:1.25rem; margin-bottom:.4em; }
+  .step p{ color:var(--stone); margin-bottom:0; font-size:.98rem; }
+
+  /* Testimonials */
+  .testimonials-grid{ display:grid; grid-template-columns:1fr; gap:24px; }
+  @media(min-width:760px){ .testimonials-grid{ grid-template-columns:1fr 1fr; } }
+  .testimonial{ background:#fff; border-radius:var(--radius); box-shadow:var(--shadow); padding:28px; }
+  .stars{ color:var(--accent); font-size:1.1rem; letter-spacing:.1em; margin-bottom:12px; }
+  .testimonial blockquote{ margin:0 0 14px; font-family:var(--font-display); font-size:1.15rem; font-style:italic; color:var(--ink); }
+  .testimonial cite{ font-style:normal; color:var(--stone); font-size:.9rem; }
+  .testimonial-note{ text-align:center; color:var(--stone); font-size:.85rem; margin-top:28px; }
+
+  /* Promise */
+  .promise{ background:var(--roller); color:#fff; border-radius:24px; padding:48px 28px; text-align:center; }
+  .promise h2{ color:#fff; }
+  .promise p{ max-width:60ch; margin-left:auto; margin-right:auto; color:#eef4f0; font-size:1.1rem; }
+  .promise .signature{ font-family:var(--font-display); font-style:italic; color:var(--accent); font-size:1.1rem; margin-top:20px; }
+  .badges{ display:flex; flex-wrap:wrap; gap:12px; justify-content:center; margin-top:28px; }
+  .badge{
+    background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.35);
+    border-radius:999px; padding:8px 18px; font-family:var(--font-mono); font-size:.82rem;
+  }
+
+  /* Contact */
+  .contact-grid{ display:grid; grid-template-columns:1fr; gap:40px; }
+  @media(min-width:900px){ .contact-grid{ grid-template-columns:1fr 1.1fr; } }
+  .contact-info h2{ font-size:clamp(1.8rem,4.5vw,2.4rem); }
+  .contact-info p{ color:var(--stone); }
+  .contact-line{ display:flex; align-items:center; gap:12px; margin-bottom:16px; font-family:var(--font-mono); font-size:1.05rem; }
+  .contact-line a{ text-decoration:none; color:var(--ink); font-weight:500; }
+  .contact-line a:hover{ color:var(--roller); }
+  .contact-icon{
+    width:36px; height:36px; border-radius:50%; background:var(--roller); color:#fff;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0;
+  }
+  .license-note{ font-size:.82rem; color:var(--stone); margin-top:24px; font-family:var(--font-mono); }
+
+  form.quote-form{ background:#fff; border-radius:var(--radius); box-shadow:var(--shadow); padding:28px; }
+  .field{ margin-bottom:18px; }
+  .field label{ display:block; font-weight:600; font-size:.92rem; margin-bottom:6px; }
+  .field input, .field select, .field textarea{
+    width:100%; padding:12px 14px; border:1.5px solid var(--trim); border-radius:10px;
+    font-family:var(--font-body); font-size:1rem; background:var(--canvas); color:var(--ink);
+  }
+  .field input:focus, .field select:focus, .field textarea:focus{
+    outline:2px solid var(--roller); outline-offset:1px; border-color:var(--roller);
+  }
+  .field textarea{ resize:vertical; min-height:100px; }
+  .form-footnote{ font-size:.82rem; color:var(--stone); margin-top:10px; text-align:center; }
+
+  /* Footer */
+  footer{ background:var(--ink); color:#d9d7d2; padding:48px 0 32px; font-size:.92rem; }
+  .footer-grid{ display:grid; grid-template-columns:1fr; gap:28px; margin-bottom:28px; }
+  @media(min-width:640px){ .footer-grid{ grid-template-columns:1.3fr 1fr 1fr; } }
+  footer .wordmark{ color:#fff; }
+  footer .wordmark span{ color:var(--accent); }
+  footer h3{ font-family:var(--font-body); font-weight:600; font-size:.85rem; text-transform:uppercase; letter-spacing:.08em; color:#fff; margin-bottom:12px; }
+  footer a{ color:#d9d7d2; text-decoration:none; }
+  footer a:hover{ color:var(--accent); }
+  footer ul li{ margin-bottom:8px; }
+  .footer-bottom{ border-top:1px solid rgba(255,255,255,.15); padding-top:20px; display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; font-size:.8rem; color:#9a9890; }
+
+  /* Sticky bottom bar */
+  .sticky-bar{
+    position:fixed; left:0; right:0; bottom:0; z-index:100;
+    background:var(--ink); color:#fff;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    display:flex; gap:10px; align-items:stretch; box-shadow:0 -6px 20px rgba(0,0,0,.25);
+  }
+  .sticky-bar .btn{ flex:1; padding:12px 14px; font-size:.95rem; }
+  .sticky-bar .btn-outline{ border-color:rgba(255,255,255,.5); }
+
+  /* Reveal animation */
+  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.is-visible{ opacity:1; transform:none; }
+
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,*::before,*::after{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+    .reveal{ opacity:1; transform:none; }
+  }
+
+  @media (min-width:960px){
+    section{ padding:96px 0; }
+  }
+</style>
+</head>
+<body data-lang="en">
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a href="#top" class="wordmark">SJ <span>Painters</span></a>
+    <div class="header-actions">
+      <a class="header-call" href="tel:+14087707109" aria-label="Call SJ Painters at (408) 770-7109">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (408) 770-7109
+      </a>
+      <button class="lang-toggle" id="langToggle" type="button" aria-pressed="false">
+        <span data-en>ES</span><span data-es>EN</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top" aria-label="Introduction">
+    <img class="hero-bg" src="https://images.unsplash.com/photo-1637177938129-0bc6a663a315?fm=jpg&q=80&w=1600&auto=format&fit=crop" alt="Freshly painted two-story house exterior in blue and white under a clear blue sky" fetchpriority="high">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="eyebrow"><span data-en>San Jose &amp; the Bay Area</span><span data-es>San José y el Área de la Bahía</span></span>
+      <h1><span data-en>Concierge Painting</span><span data-es>Pintura de Concierge</span></h1>
+      <p class="lede"><span data-en>You just relax.</span><span data-es>Tú solo relájate.</span></p>
+      <p class="desc">
+        <span data-en>Transform your space without lifting a finger. We move the furniture, protect your floors, paint with care, and clean up after ourselves.</span>
+        <span data-es>Transforma tu espacio sin mover un dedo. Movemos los muebles, protegemos tus pisos, pintamos con cuidado y limpiamos todo al terminar.</span>
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="tel:+14087707109" aria-label="Call SJ Painters now at (408) 770-7109">
+          <span data-en>Call (408) 770-7109</span><span data-es>Llamar (408) 770-7109</span>
+        </a>
+        <a class="btn btn-outline" href="#contact" aria-label="Jump to the free quote form">
+          <span data-en>Get a Free Quote</span><span data-es>Cotización Gratis</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span data-en>What We Do</span><span data-es>Lo Que Hacemos</span></span>
+        <h2 id="services-heading"><span data-en>Full-Service Painting</span><span data-es>Pintura de Servicio Completo</span></h2>
+        <p><span data-en>Interior, exterior, remodeling, and repairs — one crew, one standard of care.</span><span data-es>Interior, exterior, remodelación y reparaciones — un solo equipo, un solo estándar de cuidado.</span></p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1492138645880-160f6a5136fa?fm=jpg&q=75&w=800&auto=format&fit=crop" alt="Bright, freshly painted empty living room with natural light" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg>
+            </span>
+            <h3><span data-en>Interior Painting</span><span data-es>Pintura Interior</span></h3>
+            <p><span data-en>Walls, ceilings, trim, and cabinets, finished clean and even in every room.</span><span data-es>Paredes, techos, molduras y gabinetes, con un acabado limpio y parejo en cada cuarto.</span></p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1637177938129-0bc6a663a315?fm=jpg&q=75&w=800&auto=format&fit=crop" alt="Exterior of a house freshly painted in blue and white" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M3 8l9-5 9 5"/><path d="M9 21v-6h6v6"/></svg>
+            </span>
+            <h3><span data-en>Exterior Painting</span><span data-es>Pintura Exterior</span></h3>
+            <p><span data-en>Weather-ready coatings that protect your home and boost curb appeal.</span><span data-es>Acabados resistentes al clima que protegen tu casa y mejoran su apariencia.</span></p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1682888813913-e13f18692019?fm=jpg&q=75&w=800&auto=format&fit=crop" alt="Modern remodeled kitchen with white cabinets and a marble island" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></svg>
+            </span>
+            <h3><span data-en>Remodeling</span><span data-es>Remodelación</span></h3>
+            <p><span data-en>Paint-ready renovation support that ties your remodel together.</span><span data-es>Apoyo en renovaciones listas para pintar que completan tu remodelación.</span></p>
+          </div>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1717281234297-3def5ae3eee1?fm=jpg&q=75&w=800&auto=format&fit=crop" alt="Painter carefully applying paint to a wall with a roller" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="service-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3l3 3L7 20H4v-3z"/><path d="M2 22l3-1"/></svg>
+            </span>
+            <h3><span data-en>Structural Repairs</span><span data-es>Reparaciones Estructurales</span></h3>
+            <p><span data-en>Drywall, stucco, and trim repairs done right before we ever pick up a brush.</span><span data-es>Reparaciones de tablaroca, estuco y molduras hechas bien antes de tomar la brocha.</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCIERGE -->
+  <section class="section-trim" aria-labelledby="concierge-heading">
+    <div class="container">
+      <div class="concierge">
+        <div class="concierge-media reveal">
+          <img src="https://images.unsplash.com/photo-1675191863404-e1db618d6655?fm=jpg&q=80&w=1000&auto=format&fit=crop" alt="Painter rolling fresh green paint onto an interior wall" loading="lazy">
+        </div>
+        <div class="reveal">
+          <span class="eyebrow"><span data-en>The Concierge Difference</span><span data-es>La Diferencia Concierge</span></span>
+          <h2 id="concierge-heading"><span data-en>Zero Stress, By Design</span><span data-es>Cero Estrés, Por Diseño</span></h2>
+          <p><span data-en>Most painters sell you color. We sell you a hassle-free experience — from the first walkthrough to the final wipe-down.</span><span data-es>La mayoría de los pintores te venden color. Nosotros te ofrecemos una experiencia sin complicaciones — desde la primera visita hasta la limpieza final.</span></p>
+          <ul class="concierge-list">
+            <li>
+              <span class="check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span><strong><span data-en>We move your furniture</span><span data-es>Movemos tus muebles</span></strong><span data-en>Every piece shifted and covered, no strained backs on your end.</span><span data-es>Cada mueble movido y cubierto, sin esfuerzo de tu parte.</span></span>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span><strong><span data-en>We protect your floors</span><span data-es>Protegemos tus pisos</span></strong><span data-en>Drop cloths and floor protection on every job, every time.</span><span data-es>Cobertores y protección de piso en cada trabajo, siempre.</span></span>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>
+              </span>
+              <span><strong><span data-en>We clean up when we're done</span><span data-es>Limpiamos todo al terminar</span></strong><span data-en>No dust, no drips, no leftover tape on the way out.</span><span data-es>Sin polvo, sin goteos, sin cinta olvidada al salir.</span></span>
+            </li>
+          </ul>
+          <p class="concierge-punch"><span data-en>You just relax.</span><span data-es>Tú solo relájate.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section aria-labelledby="how-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span data-en>How It Works</span><span data-es>Cómo Funciona</span></span>
+        <h2 id="how-heading"><span data-en>Three Simple Steps</span><span data-es>Tres Pasos Simples</span></h2>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01 · <span data-en>Consult</span><span data-es>Consulta</span></span>
+          <h3><span data-en>We listen first</span><span data-es>Primero escuchamos</span></h3>
+          <p><span data-en>We visit your home, talk through your vision, and give you a clear, honest quote — no pressure.</span><span data-es>Visitamos tu casa, hablamos de tu visión y te damos una cotización clara y honesta — sin presión.</span></p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02 · <span data-en>Prep</span><span data-es>Preparación</span></span>
+          <h3><span data-en>We protect everything</span><span data-es>Protegemos todo</span></h3>
+          <p><span data-en>Furniture moved, floors covered, surfaces prepped and repaired so the paint goes on right.</span><span data-es>Muebles movidos, pisos cubiertos, superficies preparadas y reparadas para que la pintura quede bien.</span></p>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03 · <span data-en>Paint</span><span data-es>Pintura</span></span>
+          <h3><span data-en>We paint &amp; clean up</span><span data-es>Pintamos y limpiamos</span></h3>
+          <p><span data-en>Our crew paints with precision, then cleans up completely before we ever say we're done.</span><span data-es>Nuestro equipo pinta con precisión y limpia todo por completo antes de decir que terminamos.</span></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section-trim" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span data-en>What Homeowners Say</span><span data-es>Lo Que Dicen Los Clientes</span></span>
+        <h2 id="testimonials-heading"><span data-en>Trusted Around the Bay</span><span data-es>De Confianza en la Bahía</span></h2>
+      </div>
+      <div class="testimonials-grid">
+        <blockquote class="testimonial reveal" style="margin:0;">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p class="visually-hidden">Rated 5 out of 5 stars</p>
+          <blockquote>"[Placeholder — insert a real client testimonial here]"</blockquote>
+          <cite>— [Placeholder name], San Jose</cite>
+        </blockquote>
+        <blockquote class="testimonial reveal" style="margin:0;">
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <p class="visually-hidden">Rated 5 out of 5 stars</p>
+          <blockquote>"[Placeholder — insert a real client testimonial here]"</blockquote>
+          <cite>— [Placeholder name], Bay Area</cite>
+        </blockquote>
+      </div>
+      <p class="testimonial-note">[Placeholder: replace with verified customer reviews before launch]</p>
+    </div>
+  </section>
+
+  <!-- PROMISE -->
+  <section aria-labelledby="promise-heading">
+    <div class="container">
+      <div class="promise reveal">
+        <span class="eyebrow" style="color:var(--accent);"><span data-en>Jorge's Promise</span><span data-es>La Promesa de Jorge</span></span>
+        <h2 id="promise-heading"><span data-en>You just relax.</span><span data-es>Tú solo relájate.</span></h2>
+        <p>
+          <span data-en>My crew treats every home like our own. We show up on time, protect what matters, and don't leave until it's right. That's the standard behind every job we take on in the Bay Area.</span>
+          <span data-es>Mi equipo trata cada casa como si fuera la nuestra. Llegamos a tiempo, protegemos lo que importa y no nos vamos hasta que quede bien. Ese es el estándar detrás de cada trabajo que hacemos en el Área de la Bahía.</span>
+        </p>
+        <p class="signature">— Jorge, <span data-en>Owner, SJ Painters</span><span data-es>Dueño, SJ Painters</span></p>
+        <div class="badges">
+          <span class="badge"><span data-en>Licensed</span><span data-es>Licenciado</span></span>
+          <span class="badge"><span data-en>Insured</span><span data-es>Asegurado</span></span>
+          <span class="badge"><span data-en>Bilingual — English &amp; Spanish</span><span data-es>Bilingüe — Inglés y Español</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section-trim" id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow"><span data-en>Free Estimate</span><span data-es>Estimado Gratis</span></span>
+          <h2 id="contact-heading"><span data-en>Let's Talk About Your Space</span><span data-es>Hablemos de tu Espacio</span></h2>
+          <p><span data-en>Call, email, or send the form — Jorge personally follows up on every request.</span><span data-es>Llama, escribe un correo, o envía el formulario — Jorge da seguimiento personalmente a cada solicitud.</span></p>
+
+          <div class="contact-line">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </span>
+            <a href="tel:+14087707109" aria-label="Call SJ Painters at (408) 770-7109">(408) 770-7109</a>
+          </div>
+          <div class="contact-line">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M22 6l-10 7L2 6"/></svg>
+            </span>
+            <a href="mailto:jorgelopez0701@hotmail.com" aria-label="Email SJ Painters">jorgelopez0701@hotmail.com</a>
+          </div>
+          <div class="contact-line">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span><span data-en>San Jose, CA · Serving the greater Bay Area</span><span data-es>San José, CA · Sirviendo el Área de la Bahía</span></span>
+          </div>
+
+          <p class="license-note">CA <span data-en>Contractor License</span><span data-es>Licencia de Contratista</span> #[placeholder]</p>
+        </div>
+
+        <div class="reveal">
+          <form class="quote-form" id="quoteForm" action="mailto:jorgelopez0701@hotmail.com" method="post" enctype="text/plain">
+            <div class="field">
+              <label for="name"><span data-en>Name</span><span data-es>Nombre</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="phone"><span data-en>Phone</span><span data-es>Teléfono</span></label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="service"><span data-en>Service Needed</span><span data-es>Servicio Necesitado</span></label>
+              <select id="service" name="service">
+                <option value="Interior"><span data-en></span>Interior Painting</option>
+                <option value="Exterior">Exterior Painting</option>
+                <option value="Remodeling">Remodeling</option>
+                <option value="Repairs">Structural Repairs</option>
+                <option value="Not sure">Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message"><span data-en>Tell us about your project</span><span data-es>Cuéntanos sobre tu proyecto</span></label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid-green" style="width:100%;" aria-label="Request your free quote">
+              <span data-en>Request My Free Quote</span><span data-es>Solicitar Mi Cotización Gratis</span>
+            </button>
+            <p class="form-footnote">
+              <span data-en">Prefer to talk it through? Call </span><span data-es>¿Prefieres hablar? Llama al </span><a href="tel:+14087707109">(408) 770-7109</a>.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="wordmark">SJ <span>Painters</span></a>
+        <p style="margin-top:12px; max-width:32ch; color:#b9b7b0;">
+          <span data-en>Concierge painting for San Jose &amp; the Bay Area. You just relax.</span>
+          <span data-es>Pintura de concierge para San José y el Área de la Bahía. Tú solo relájate.</span>
+        </p>
+      </div>
+      <div>
+        <h3><span data-en>Contact</span><span data-es>Contacto</span></h3>
+        <ul>
+          <li><a href="tel:+14087707109">(408) 770-7109</a></li>
+          <li><a href="mailto:jorgelopez0701@hotmail.com">jorgelopez0701@hotmail.com</a></li>
+          <li><span data-en>San Jose, CA</span><span data-es>San José, CA</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3><span data-en>Explore</span><span data-es>Explora</span></h3>
+        <ul>
+          <li><a href="#contact"><span data-en>Free Estimate</span><span data-es>Estimado Gratis</span></a></li>
+          <li><a href="tel:+14087707109"><span data-en>Call Jorge</span><span data-es>Llamar a Jorge</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> SJ Painters. <span data-en>All rights reserved.</span><span data-es>Todos los derechos reservados.</span></span>
+      <span><span data-en>Licensed &amp; insured. License #[placeholder].</span><span data-es>Licenciado y asegurado. Licencia #[placeholder].</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- STICKY BOTTOM CALL / QUOTE BAR -->
+<div class="sticky-bar" role="region" aria-label="Quick contact">
+  <a class="btn btn-outline" href="tel:+14087707109" aria-label="Call SJ Painters now at (408) 770-7109">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    <span data-en>Call Jorge</span><span data-es>Llamar a Jorge</span>
+  </a>
+  <a class="btn btn-primary" href="#contact" aria-label="Jump to the free quote form">
+    <span data-en>Get a Quote</span><span data-es>Pide Cotización</span> →
+  </a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  // Language toggle
+  var body = document.body;
+  var toggle = document.getElementById('langToggle');
+  toggle.addEventListener('click', function(){
+    var next = body.getAttribute('data-lang') === 'es' ? 'en' : 'es';
+    body.setAttribute('data-lang', next);
+    document.documentElement.setAttribute('lang', next);
+    toggle.setAttribute('aria-pressed', String(next === 'es'));
+  });
+
+  // Footer year
+  var yearEl = document.getElementById('year');
+  if (yearEl) { yearEl.textContent = new Date().getFullYear(); }
+
+  // Progressive-enhancement mailto quote request
+  var form = document.getElementById('quoteForm');
+  if (form) {
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = form.name.value.trim();
+      var phone = form.phone.value.trim();
+      var service = form.service.value;
+      var message = form.message.value.trim();
+      var subject = encodeURIComponent('Free Quote Request from ' + (name || 'website visitor'));
+      var body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Phone: ' + phone + '\n' +
+        'Service: ' + service + '\n' +
+        'Message: ' + message
+      );
+      window.location.href = 'mailto:jorgelopez0701@hotmail.com?subject=' + subject + '&body=' + body;
+    });
+  }
+
+  // Scroll reveal
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var reveals = document.querySelectorAll('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    reveals.forEach(function(el){ el.classList.add('is-visible'); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    reveals.forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+
+</body>
+</html>
